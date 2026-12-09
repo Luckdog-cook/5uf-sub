@@ -42,5 +42,4 @@
 [ 42] 5UF 美国3，Hysteria2	hysteria2	usa1.xinhuanet.network:443
 [ 43] 5UF 日本3，Hysteria2	hysteria2	jp1.xinhuanet.network:443
 [ 44] 5UF 澳大利亚3，Hysteria2	hysteria2	au1.xinhuanet.network:443
-[ 45] 5UF 香港6，新直连，Hysteria2	hysteria2	hk6.xinhuanet.network:443
-[ 46] 5UF 英国3，Hysteria2	hysteria2	uk1.xinhuanet.network:443
+[ 45] 5UF 英国3，Hysteria2	hysteria2	uk1.xinhuanet.network:443

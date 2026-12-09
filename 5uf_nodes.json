@@ -7,7 +7,7 @@
     "uuid": "179dad2b-73eb-458e-8d5c-6ffcee62aa6c"
   },
   "subscription": "https://api.5ufclub.com/vclash/179dad2b-73eb-458e-8d5c-6ffcee62aa6c",
-  "count": 46,
+  "count": 45,
   "groups": {
     "DE": 1,
     "FR": 5,
@@ -17,7 +17,7 @@
     "SG": 1,
     "TW": 1,
     "US": 2,
-    "OTHER": 30
+    "OTHER": 29
   },
   "proxies": [
     {
@@ -764,17 +764,6 @@
       "port": 443,
       "password": "179dad2b-73eb-458e-8d5c-6ffcee62aa6c",
       "sni": "au1.xinhuanet.network",
-      "alpn": {},
-      "skip-cert-verify": false,
-      "udp": true
-    },
-    {
-      "name": "5UF 香港6，新直连，Hysteria2",
-      "type": "hysteria2",
-      "server": "hk6.xinhuanet.network",
-      "port": 443,
-      "password": "179dad2b-73eb-458e-8d5c-6ffcee62aa6c",
-      "sni": "hk6.xinhuanet.network",
       "alpn": {},
       "skip-cert-verify": false,
       "udp": true

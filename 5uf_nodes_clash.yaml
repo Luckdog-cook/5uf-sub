@@ -661,16 +661,6 @@ proxies:
       - h3
     skip-cert-verify: false
     udp: true
-  - name: '5UF 香港6，新直连，Hysteria2'
-    type: hysteria2
-    server: hk6.xinhuanet.network
-    port: 443
-    password: 179dad2b-73eb-458e-8d5c-6ffcee62aa6c
-    sni: hk6.xinhuanet.network
-    alpn:
-      - h3
-    skip-cert-verify: false
-    udp: true
   - name: '5UF 新加坡 sg3，Hysteria2'
     type: hysteria2
     server: sg1.xinhuanet.network
@@ -757,7 +747,6 @@ proxy-groups:
       - '5UF 美国3，Hysteria2'
       - '5UF 日本3，Hysteria2'
       - '5UF 澳大利亚3，Hysteria2'
-      - '5UF 香港6，新直连，Hysteria2'
       - '5UF 新加坡 sg3，Hysteria2'
       - '5UF 英国3，Hysteria2'
       - '5UF 美国 7,可购买独立IP服务器'
